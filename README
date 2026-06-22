@@ -1,0 +1,247 @@
+# Typing Speed Tester
+
+![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
+![Status](https://img.shields.io/badge/Status-Active-success.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![Build](https://img.shields.io/badge/Build-Passing-brightgreen.svg)
+![PRs](https://img.shields.io/badge/PRs-Welcome-orange.svg)
+
+Aplikasi Typing Speed Tester modern yang dibuat menggunakan Python, CustomTkinter, SQLite, dan Matplotlib untuk mengukur kecepatan mengetik, akurasi, serta melacak perkembangan pengguna melalui sistem statistik dan dashboard analitik.
+
+📖 Deskripsi
+Typing Speed Tester adalah aplikasi desktop yang membantu pengguna:
+- Mengukur kecepatan mengetik (WPM & CPM)
+- Menghitung akurasi pengetikan
+- Melihat riwayat hasil tes
+- Menganalisis perkembangan kemampuan mengetik
+- Mendapatkan rank, grade, dan badge berdasarkan performa
+
+✨ Fitur Utama
+    ⌨ Typing Test
+    Perhitungan WPM (Words Per Minute)
+    Perhitungan CPM (Characters Per Minute)
+    Akurasi pengetikan
+    Deteksi kesalahan (errors)
+    Penghitung karakter
+    Live statistics (real-time)
+    Auto finish saat teks selesai diketik
+    Sistem timer
+    ⏱ Pengaturan Durasi
+
+Pilih durasi tes:
+    15 detik
+    30 detik
+    60 detik
+    120 detik
+    📊 Statistik Real-Time
+
+Menampilkan:
+    WPM
+    CPM
+    Accuracy
+    Errors
+    Jumlah karakter yang diketik
+    🏆 Sistem Rank
+    WPM	Rank
+    < 30	Beginner
+    30 - 49	Intermediate
+    50 - 79	Advanced
+    80 - 99	Expert
+    ≥ 100	Master
+    🎓 Sistem Grade
+
+Rumus perhitungan skor:
+Score = (WPM × 0.7) + (Accuracy × 0.3)
+Score	Grade
+≥ 95	S
+≥ 85	A
+≥ 70	B
+≥ 55	C
+< 55	D
+🏅 Sistem Badge
+
+Badge diberikan berdasarkan pencapaian pengguna.
+
+Contoh:
+
+Syarat	Badge
+Tes pertama	Newbie
+WPM ≥ 50	Speedster
+WPM ≥ 80	Fast Fingers
+Accuracy ≥ 98%	Precision Master
+WPM ≥ 100	Typing Legend
+🗄 Sistem Database
+
+Menggunakan SQLite untuk menyimpan data secara lokal.
+
+Data yang disimpan:
+
+Tanggal tes
+WPM
+CPM
+Accuracy
+Errors
+Score
+Rank
+Grade
+Badge
+Durasi tes
+📜 Riwayat Tes
+
+Fitur:
+
+Menampilkan seluruh hasil tes sebelumnya
+Menyimpan data secara permanen
+Menghapus seluruh riwayat tes
+📈 Dashboard Analitik
+
+Dashboard menyediakan:
+
+Statistik Mingguan
+Rata-rata WPM
+Rata-rata Akurasi
+Jumlah tes
+Statistik Bulanan
+Rata-rata WPM
+Rata-rata Akurasi
+Jumlah tes
+Grafik Perkembangan
+Grafik WPM
+
+Menampilkan perkembangan kecepatan mengetik dari waktu ke waktu.
+
+Grafik Accuracy
+
+Menampilkan perkembangan akurasi pengetikan.
+
+📤 Export CSV
+
+Data dapat diekspor ke file:
+
+typing_history.csv
+
+Isi file:
+
+Tanggal
+WPM
+CPM
+Accuracy
+Errors
+Score
+Rank
+Grade
+Badge
+Duration
+🌙 Tema Aplikasi
+
+Mendukung:
+
+Dark Mode
+Light Mode
+⌨ Shortcut Keyboard
+Shortcut	Fungsi
+Ctrl + R	Restart Tes
+Ctrl + Enter	Selesaikan Tes
+🛠 Teknologi yang Digunakan
+Teknologi	Fungsi
+Python	Bahasa Pemrograman
+CustomTkinter	GUI Modern
+SQLite3	Database Lokal
+Matplotlib	Visualisasi Grafik
+CSV	Export Data
+📂 Struktur Proyek
+Typing Speed Tester
+│
+├── main.py
+│
+├── database/
+│   ├── database.py
+│   └── typing.db
+│
+├── ui/
+│   ├── app.py
+│   ├── dashboard_window.py
+│   └── history_window.py
+│
+├── texts.py
+│
+└── README.md
+
+🚀 Instalasi
+1. Clone Repository
+git clone https://github.com/username/typing-speed-tester.git
+2. Masuk ke Folder Proyek
+cd typing-speed-tester
+3. Install Dependensi
+pip install customtkinter matplotlib
+4. Jalankan Aplikasi
+python main.py
+🗃 Skema Database
+CREATE TABLE test_results (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    date TEXT,
+    wpm REAL,
+    cpm REAL,
+    accuracy REAL,
+    errors INTEGER,
+    score INTEGER,
+    rank TEXT,
+    grade TEXT,
+    badge TEXT,
+    duration REAL
+);
+
+🎯 Roadmap Pengembangan
+Phase 6
+🏆 Achievement System
+Achievement unlock
+Progress achievement
+Achievement window
+
+🥇 Leaderboard
+Best WPM
+Best Accuracy
+Highest Score
+
+👤 Profil Pengguna
+Statistik pribadi
+Total tes
+Total waktu mengetik
+
+Phase 7
+🎮 Practice Mode
+Latihan huruf
+Latihan kata
+Latihan karakter yang sering salah
+
+⚔ Multiplayer
+Local race mode
+Online typing battle
+
+Phase 8
+☁ Cloud Features
+Login pengguna
+Sinkronisasi data
+Global leaderboard
+Backup online
+🤝 Kontribusi
+
+Kontribusi sangat terbuka.
+
+Jika ingin menambahkan fitur atau memperbaiki bug:
+
+Fork repository
+Buat branch baru
+Commit perubahan
+Buat Pull Request
+📄 Lisensi
+
+Proyek ini menggunakan lisensi MIT License.
+
+❤️ Dibuat Dengan
+Python
+CustomTkinter
+SQLite
+Matplotlib
+
+Selamat berlatih dan tingkatkan kecepatan mengetik Anda! 🚀⌨
